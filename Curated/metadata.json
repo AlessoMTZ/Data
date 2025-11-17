@@ -1,0 +1,17 @@
+{
+  "fecha_procesamiento": "2025-11-16T23:05:59.141869",
+  "tablas_creadas": [
+    "exportaciones_mensual.parquet",
+    "top_exportadores_mes.parquet",
+    "destinos_6_meses.parquet",
+    "exportaciones_detalle.parquet",
+    "resumen_sectorial.parquet"
+  ],
+  "resumen": {
+    "exportaciones_mensual": 3,
+    "top_exportadores_mes": 12551,
+    "destinos_6_meses": 188,
+    "exportaciones_detalle": 346563,
+    "resumen_sectorial": 10295
+  }
+}
